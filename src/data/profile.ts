@@ -1,5 +1,7 @@
-// 所有访客可见内容均来自《陈源-全栈开发工程师简历.pdf》（3 页）。
-// 简历未提供 GitHub / 个人站点 / 头像 / 在线演示地址，因此这里不配置这些字段。
+// 访客可见内容有两个事实源：
+// 1. 《陈源-全栈开发工程师简历.pdf》（3 页）—— 身份、项目、经历、教育、联系方式与大部分技能条目。
+// 2. 站点所有者于 2026-12-03 明确补充的 SDD（规范驱动开发）—— 见下方三处「所有者补充」注释。
+// 简历未提供 GitHub / 个人站点 / 头像 / 在线演示地址，因此不配置这些字段。
 
 export interface NavItem {
   label: string
@@ -83,7 +85,8 @@ export const profile: Profile = {
     { label: '2286389313@qq.com', href: 'mailto:2286389313@qq.com', kind: 'email' },
     { label: '183-9090-2825', href: 'tel:18390902825', kind: 'phone' },
   ],
-  chips: ['React 18/19', 'Next.js 15', 'TypeScript', 'Ant Design', 'AntV G6', 'Python'],
+  // 所有者补充（2026-12-03）：SDD 短标签，非简历原文。
+  chips: ['React 18/19', 'Next.js 15', 'TypeScript', 'Ant Design', 'AntV G6', 'Python', 'SDD'],
   projects: [
     {
       name: 'AI 应用管理平台（Dify 二次开发）',
@@ -97,6 +100,8 @@ export const profile: Profile = {
         '负责提示词模板、模型选择、效果测试与 AI 优化的串联，打通编排节点的插件选择、模型选择、工作流运行与开场白初始化。修复节点无法选中、展示值与实际提交值不一致，保证页面状态和接口数据一致。',
         '按运营管理、运营人员、委办局、应用开发者四类角色适配工作台的数据范围和操作入口；统一弹窗、按钮、标签与分页，并处理表格固定列、图表遮挡和环形图展示问题。',
         '服务端改动在 Dify 的 Python 扩展中：修正知识库、专业词库的可见权限和关联应用统计；补上应用集与广场的上架锁定、失效成员判定和上架描述回填；工具关联数计入草稿和已发布画布，锁定后禁止再添加；统计范围跟随当前登录空间，操作日志按状态筛选。',
+        // 所有者补充（2026-12-03）：SDD 方法论标注，非简历原文。
+        '规范驱动开发（SDD）：把页面与 Python 扩展的意图写成规格，按前端 / 服务端 / 测试 / 审查分工交给 Cursor 生成实现；看运行效果和 diff，改规格后重新生成，检查通过才验收上线。',
       ],
       tags: [
         'Next.js 15',
@@ -107,6 +112,7 @@ export const profile: Profile = {
         'Tailwind CSS',
         'ECharts',
         'React Flow',
+        'SDD（规范驱动开发）', // 所有者补充（2026-12-03）
       ],
     },
     {
@@ -196,7 +202,8 @@ export const profile: Profile = {
     },
     {
       category: '工程化与协作',
-      items: ['Vite', 'Webpack', '组件库建设', '代码评审'],
+      // 所有者补充（2026-12-03）：SDD 条目，非简历原文。
+      items: ['Vite', 'Webpack', '组件库建设', '代码评审', 'SDD（规范驱动开发）'],
     },
     {
       category: 'Vibe Coding',
