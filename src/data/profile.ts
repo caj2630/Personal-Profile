@@ -202,8 +202,7 @@ export const profile: Profile = {
     },
     {
       category: '工程化与协作',
-      // 所有者补充（2026-12-03）：SDD 条目，非简历原文。
-      items: ['Vite', 'Webpack', '组件库建设', '代码评审', 'SDD（规范驱动开发）'],
+      items: ['Vite', 'Webpack', '组件库建设', '代码评审'],
     },
     {
       category: 'Vibe Coding',
@@ -212,6 +211,16 @@ export const profile: Profile = {
         'Cursor 生成规则和实现',
         '前端 / 服务端 / 测试 / 审查分工',
         '看运行效果和 diff，检查通过后验收',
+      ],
+    },
+    {
+      // 所有者补充（2026-12-03）：整组为 SDD 方法论补充，非简历原文；做法条目重组自「AI 应用管理平台」项目要点。
+      category: '规范驱动开发（SDD）',
+      items: [
+        '先把意图写成规格',
+        '按前端 / 服务端 / 测试 / 审查分工交给 Cursor 生成',
+        '看运行效果和 diff，改规格后重新生成',
+        '检查通过才验收上线',
       ],
     },
     {
